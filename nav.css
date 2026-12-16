@@ -1,0 +1,186 @@
+/* Design tokens */
+:root{
+    /* Brand and UI colors */
+    --primary-color: #012E7C;
+    --primary-color-light: #005DFF;
+    --background-color: #FFFFFF;
+    --accent-color: #f5c400;
+    --success-color: #00a879;
+    --color-primary-hover: #004bd0;
+    --color-secondary-hover: #eaf2ff;
+    --color-hero-background-start: #f8fbff;
+    --color-hero-background-middle: #eef5ff;
+    --color-hero-background-end: #e6effc;
+    --color-mask-opaque: #000;
+    --color-hero-diagonal: rgb(6 49 112 / 8%);
+    --color-hero-diagonal-strong: rgb(6 49 112 / 9%);
+    --color-border: #dce7f5;
+    --color-border-subtle: #e5ebf3;
+    --color-border-card: rgb(217 228 242 / 90%);
+    --color-surface-badge: rgb(255 255 255 / 84%);
+    --color-surface-secondary: rgb(255 255 255 / 82%);
+    --color-surface-feature: rgb(255 255 255 / 96%);
+    --color-shadow-soft: rgb(20 49 88 / 7%);
+    --color-shadow-success: rgb(0 168 121 / 13%);
+    --color-shadow-primary: rgb(0 93 255 / 20%);
+    --color-shadow-feature: rgb(19 47 82 / 12%);
+
+    /* Text colors */
+    --font-color-heading: #102c51;
+    --font-color-body: #53647b;
+    --font-color-muted: #718096;
+    --font-color-inverse: #fff;
+    --font-color-accent: #23446f;
+    --font-color-tagline: #d3d9e3;
+    --font-color-feature: #18395f;
+
+    /* Font families */
+    --font-family-body: "Merriweather", Georgia, serif;
+    --font-family-heading: "Playfair Display", Georgia, serif;
+    --font-family-navigation: Georgia, "Times New Roman", serif;
+
+    /* Font sizes */
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.8rem;
+    --font-size-md: 0.9rem;
+    --font-size-base: 1rem;
+    --font-size-brand: clamp(1.5rem, 3vw, 2.25rem);
+    --font-size-navigation: clamp(0.875rem, 1.65vw, 1.05rem);
+    --font-size-hero: clamp(2.8rem, 5.2vw, 4.75rem);
+    --font-size-hero-mobile: clamp(2.65rem, 10vw, 3.7rem);
+    --font-size-feature-title: clamp(0.75rem, 1.1vw, 0.92rem);
+}
+
+/* Header layout */
+.header{
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 15%;
+}
+.header-upper-bar{
+    position: relative;
+    width: 100%;
+    height: 70%;
+    display: flex;
+    background-color: var(--primary-color);
+    justify-content: space-between;
+    align-items: center;
+}
+/* Lower header bar */
+.header-lower-bar{
+    position: relative;
+    width: min(45%, 450px);
+    aspect-ratio: 597 / 41;
+    margin-left: 15%;
+    background-image: url("Assets/lower-bar.svg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+}
+.brand-tagline{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--font-color-tagline);
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Brand */
+div.brand{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+}
+div.logo{
+    display: grid;
+    place-items: center;
+    width: 9%;
+    aspect-ratio: 1 / 1;
+    margin-left: 1.5%;
+    margin-top: 3.75%;
+    background-image: url("Assets/logo-placeholder.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+.logo-img{
+    display: block;
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
+.brand-name{
+    margin-left: 9%;
+    transform: translateY(25%);
+}
+.brand-name-text{
+    font-size: var(--font-size-brand);
+    color: var(--font-color-inverse);
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-decoration-color: var(--accent-color);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 2px;
+    white-space: nowrap;
+}
+
+/* Navbar */
+.navbar{
+    position: absolute;
+    top: 50%;
+    right: 2%;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transform: translateY(-50%);
+    font-family: var(--font-family-navigation);
+    font-size: var(--font-size-sm);
+}
+.navbar ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 0.6rem;
+}
+.navbar ul li a{
+    color: var(--font-color-inverse);
+    text-decoration: none;
+    font-size: var(--font-size-navigation);
+    white-space: nowrap;
+}
+.navbar ul li a[aria-current="page"]{
+    text-decoration: underline;
+    text-decoration-color: var(--accent-color);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+.cta{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid var(--font-color-inverse);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--font-color-inverse);
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+.cta:hover{
+    border-color: var(--accent-color);
+    background: var(--accent-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+.navbar .cta{
+    font: inherit;
+}
