@@ -7,6 +7,7 @@
     <meta name="description" content="Get support from Raj Industries. Contact us for inquiries, feedback, or assistance with our services.">
     <meta name="keywords" content="Raj Industries, support, contact, help, inquiries, feedback">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="support.css">
     <link rel="stylesheet" href="nav.css">
     <link rel="stylesheet" href="footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,60 +20,79 @@
 </head>
 <body>
 <header id="header"></header>
-    <div id="lsbox" class ="login-signup-links">
-    <!-- login, signup, forgot password links -->
-    <a href="login.html">| Login |</a>
-    <a href="signup.html">| Signup |</a>
-    </div>
 <!-- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <main id="main-doc" class="main-content">
   <!-- SUPPORT OVERVIEW -->
-  <section class="section intro">
-    <h2 class="section-title">Support Center</h2>
-    <p class="section-subtitle">
-      Get the help you need from our dedicated support team.
-    </p>
-    <img src="support-intro.jpg" alt="Raj Industries Support" class="intro-image" style="max-width: 100%; height: auto; margin: 20px 0;">
-    <p>
-      Welcome to Raj Industries Support. We're here to help with any questions, feedback, or assistance you may need. As a growing company, we value your input and strive to provide timely responses.
-    </p>
-  </section>
+  <section class="hero" aria-labelledby="hero-heading">
+        <img class="hero-image" src="Assets/bf6cb17d-96be-401e-af88-3da2aa07b27c.png" alt="Modern glass office building at dusk">
+        <div class="hero-content">
+            <p class="hero-badge"><span aria-hidden="true"></span>Trusted. Reliable. Innovative.</p>
+            <h2 id="hero-heading">Crafting Excellence<br>in <span>Every Build</span></h2>
+            <p class="hero-description">Raj Industries is committed to delivering high-quality solutions with innovation, integrity and trust.</p>
+            <div class="hero-actions">
+                <a class="hero-button hero-button-primary" href="Upcoming.html">Explore Our Work <span aria-hidden="true">&rarr;</span></a>
+                <a class="hero-button hero-button-secondary" href="About.html">About Us</a>
+            </div>
+        </div>
+        <ul class="hero-features" aria-label="Our strengths">
+            <li class="hero-feature">
+                <span class="feature-icon" aria-hidden="true"></span>
+                <div><h3>Premium Quality</h3><p>Built to last</p></div>
+            </li>
+            <li class="hero-feature">
+                <span class="feature-icon" aria-hidden="true"></span>
+                <div><h3>Innovative Solutions</h3><p>For a smarter future</p></div>
+            </li>
+            <li class="hero-feature">
+                <span class="feature-icon" aria-hidden="true"></span>
+                <div><h3>Trusted Partner</h3><p>In your growth</p></div>
+            </li>
+            <li class="hero-feature">
+                <span class="feature-icon" aria-hidden="true"></span>
+                <div><h3>Proven Results</h3><p>Across industries</p></div>
+            </li>
+        </ul>
+    </section>
+    <div class="end-bar"></div>
+    <div class="header-lower-bar">
+        <h3>Our Support</h3>
+    </div>
 
-  <!-- CONTACT INFORMATION -->
-  <section class="section">
-    <h2 class="section-title">Contact Us</h2>
-    <p>If you need assistance, please contact our support team at <a href="mailto:support@rajindustries.com">support@rajindustries.com</a>.</p>
-    <p>Call us at: +1 (123) 456-7890</p>
-    <p>Talk to our Customer Representative for personalized help.</p>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section">
-    <h2 class="section-title">Frequently Asked Questions</h2>
-    <details>
-      <summary>What is Raj Industries?</summary>
-      <p>Raj Industries is a startup venture building a diversified conglomerate of specialized brands in digital media, automotive, technology, and innovation sectors.</p>
-    </details>
-    <details>
-      <summary>How can I invest?</summary>
-      <p>Visit our <a href="Investors.html">Investors</a> page for more information on investment opportunities.</p>
-    </details>
-    <details>
-      <summary>Are there job openings?</summary>
-      <p>Check our <a href="Careers.html">Careers</a> page for current openings and how to apply.</p>
-    </details>
-  </section>
-
-  <!-- FEEDBACK -->
-  <section class="section">
-    <h2 class="section-title">Provide Feedback</h2>
-    <p>
-      We appreciate your feedback! Share your thoughts on our website, services, or suggestions for improvement.
-    </p>
-  </section>
+<!-- Contact-Form -->
+    <section class="contact-form">
+        <div class="cf-intro">
+        <p class="hero-badge"><span aria-hidden="true"></span>We're here to help.</p>
+        <h2>Let's Build <em>Together</em></h2>
+        <p>Send us your question and our team will get back to you.</p>
+        </div>
+  
+        <div class="cf-card">
+        <h3>FAQs</h3>
+        <details open><summary>What services do you offer?</summary><p>Construction, design and project management.</p></details>
+        <details><summary>How soon will you reply?</summary><p>Within 2 business days.</p></details>
+        <details><summary>Do you offer site visits?</summary><p>Yes, by appointment.</p></details>
+        <details><summary>Can I request a quote?</summary><p>Yes, include your project details in the message.</p></details>
+        </div>
+  
+        <form class="cf-card cf-form" method="post" action="#">
+        <h3>Contact Us</h3>
+        <input type="text" name="name" placeholder="Name" aria-label="Name" required>
+        <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+        <input type="tel" name="phone" placeholder="Phone" aria-label="Phone">
+        <textarea name="message" rows="5" placeholder="Message" aria-label="Message" required></textarea>
+        <button type="submit" class="hero-button hero-button-primary">Send Message &rarr;</button>
+        </form>
+  
+        <div class="cf-card">
+        <div class="cf-image">Image goes here</div>
+        <h3>Get in Touch</h3>
+        <p><strong>Email</strong><br><a href="mailto:info@example.com?subject=Website%20Enquiry"></a></p>
+        <p><strong>Phone</strong><br>+91</p>
+        <p><strong>Address</strong><br></p>
+        <p><strong>Hours</strong><br>Mon to Sat, 9 AM to 6 PM</p>
+        </div>
+    </section>
 </main>
 <footer id="footer"></footer>
 </body>
-    
-    
 </html>

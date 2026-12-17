@@ -318,3 +318,10 @@
         padding-left: 1.1rem;
     }
 }
+.footer-row{
+    height: 20px;
+    width: 10px;
+    background-color: red;
+    margin-left: 100%;
+    margin-right:0;
+}
