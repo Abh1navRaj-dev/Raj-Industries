@@ -70,16 +70,23 @@
     content: "";
     pointer-events: none;
 }
-.newsroom-hero::before{
-    background: linear-gradient(115deg, var(--nr-navy) 0%, var(--nr-navy-2) 55%, var(--nr-navy-3) 100%);
-}
-/* Faint window grid; replace with a building photo if you have one */
+.newsroom-hero::before,
 .newsroom-hero::after{
-    background:
-        repeating-linear-gradient(90deg, rgb(255 255 255 / 5%) 0 1px, transparent 1px 6rem),
-        repeating-linear-gradient(0deg, rgb(255 255 255 / 5%) 0 1px, transparent 1px 4.5rem);
-    -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 65%);
-    mask-image: linear-gradient(90deg, #000 0%, transparent 65%);
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    clip-path: ellipse(130% 88% at 0% 0%);
+    content: "";
+    pointer-events: none;
+}
+/* Photo multiplied with a navy tone, so the bright sky turns deep blue */
+.newsroom-hero::before{
+    background: url("./Assets/Modern\ Office\ Building\ Against\ Blue\ Sky.png") left center / cover no-repeat, rgb(60 95 160);
+    background-blend-mode: multiply;
+}
+/* Extra navy on the left so the heading stays readable */
+.newsroom-hero::after{
+    background: linear-gradient(90deg, rgb(10 26 58 / 70%) 0%, rgb(10 26 58 / 40%) 55%, rgb(10 26 58 / 20%) 100%);
 }
 
 /* Left text starts lower than the tablet so it clears the hanging logo */
