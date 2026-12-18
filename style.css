@@ -30,6 +30,8 @@
     --color-shadow-success: rgb(0 168 121 / 13%);
     --color-shadow-primary: rgb(0 93 255 / 20%);
     --color-shadow-feature: rgb(19 47 82 / 12%);
+    --color-tablet-chip: rgb(255 255 255 / 14%);
+    --color-shadow-tablet: rgb(1 46 124 / 28%);
 
     /* Text colors */
     --font-color-heading: #102c51;

@@ -7,6 +7,7 @@
     <meta name="description" content="Stay updated with the latest news and announcements from Raj Industries. Follow us on our social media channels for real-time updates.">
     <meta name="keywords" content="Raj Industries, Newsroom, updates, announcements, social media, Instagram, Youtube, Twitter">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="newsroom.css">
     <link rel="stylesheet" href="nav.css">
     <link rel="stylesheet" href="footer.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,65 +20,119 @@
 </head>
 <body>
 <header id="header"></header>
-    <div id="lsbox" class ="login-signup-links">
-    <!-- login, signup, forgot password links -->
-    <a href="Login and Signup.html">| Login / Signup |</a>
+<main class="main-content newsroom-main">
+
+  <section class="newsroom-hero">
+    <div class="nr-intro">
+      <p class="nr-eyebrow"><span></span>NEWSROOM<span></span></p>
+      <h1 class="nr-title">Stay Updated</h1>
+      <p class="nr-lead">Explore our latest news, milestones and company updates through our official newsletter editions.</p>
+
+      <article class="nr-featured">
+        <img class="nr-featured-cover" src="images/journal-cover.png" alt="The Raj Industries Journal, Issue 01 cover">
+        <div class="nr-featured-info">
+          <span class="nr-tag">ISSUE 01 • JAN 2027</span>
+          <h2>The Raj Industries Journal</h2>
+          <p>Our first edition of the Raj Industries Journal, featuring key updates, new initiatives and more.</p>
+          <div class="nr-actions">
+            <a href="#" class="nr-btn nr-btn--gold"><i class="fa-solid fa-book-open"></i> Read Edition</a>
+            <a href="#" class="nr-btn nr-btn--outline"><i class="fa-solid fa-download"></i> Download PDF</a>
+          </div>
+        </div>
+      </article>
     </div>
-<!-- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ -->
-<main id="main-doc" class="main-content">
-  <!-- NEWSROOM OVERVIEW -->
-  <section class="section intro">
-    <h2 class="section-title">Raj Industries Newsroom</h2>
-    <p class="section-subtitle">
-      Stay informed with the latest news, updates, and stories from our journey.
-    </p>
-    <img src="newsroom-intro.jpg" alt="Raj Industries Newsroom" class="intro-image" style="max-width: 100%; height: auto; margin: 20px 0;">
-    <p>
-      Welcome to our Newsroom, your source for the latest updates, announcements, and insights from Raj Industries. As we build our diversified conglomerate, we'll share milestones, partnerships, and industry trends here.
-    </p>
+
+    <div class="tablet">
+      <div class="tablet-bar">
+        <div class="tablet-pager">
+          <button type="button" aria-label="Previous page"><i class="fa-solid fa-chevron-left"></i></button>
+          <span class="tablet-count">1 / 8</span>
+          <button type="button" aria-label="Next page"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="tablet-zoom">
+          <button type="button" aria-label="Zoom out"><i class="fa-solid fa-minus"></i></button>
+          <span>100%</span>
+          <button type="button" aria-label="Zoom in"><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <div class="tablet-tools">
+          <button type="button" aria-label="Download"><i class="fa-solid fa-download"></i></button>
+          <button type="button" aria-label="Print"><i class="fa-solid fa-print"></i></button>
+          <button type="button" aria-label="Fullscreen"><i class="fa-solid fa-expand"></i></button>
+          <button type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </div>
+
+      <div class="tablet-page">
+        <img src="images/journal-page-1.png" alt="The Raj Industries Journal, Issue 01, page 1">
+      </div>
+
+      <div class="tablet-nav">
+        <button type="button" aria-label="Previous page"><i class="fa-solid fa-arrow-left"></i></button>
+        <div class="tablet-track"><span class="tablet-thumb"></span></div>
+        <button type="button" aria-label="Next page"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
   </section>
 
-  <!-- LATEST NEWS -->
-  <section class="section">
-    <h2 class="section-title">Latest News</h2>
-    <article>
-      <h3>Company Launch Announcement</h3>
-      <p>December 19, 2025: Raj Industries officially launches its website, marking the beginning of our journey to create innovative brands across multiple sectors.</p>
-    </article>
-    <article>
-      <h3>Development Phase Update</h3>
-      <p>We're currently in the planning and development stage, focusing on digital media, automotive, and technology ventures. Stay tuned for exciting updates.</p>
-    </article>
+  <section class="newsroom-archive">
+    <div class="archive-head">
+      <h2>Newsletter Archive</h2>
+      <span class="archive-line"></span>
+      <p>Browse through our previous editions.</p>
+      <a href="#" class="nr-btn nr-btn--navy">View All Editions <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="archive-grid">
+      <article class="archive-card">
+        <img class="archive-thumb" src="images/issue-01.png" alt="Issue 01 cover">
+        <div class="archive-info">
+          <h3>Issue 01</h3>
+          <p>January 2027</p>
+          <div class="nr-actions">
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-book-open"></i> Read</a>
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-download"></i> Download</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <img class="archive-thumb" src="images/issue-02.png" alt="Issue 02 cover">
+        <div class="archive-info">
+          <h3>Issue 02</h3>
+          <p>February 2027</p>
+          <div class="nr-actions">
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-book-open"></i> Read</a>
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-download"></i> Download</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <img class="archive-thumb" src="images/issue-03.png" alt="Issue 03 cover">
+        <div class="archive-info">
+          <h3>Issue 03</h3>
+          <p>March 2027</p>
+          <div class="nr-actions">
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-book-open"></i> Read</a>
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-download"></i> Download</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <img class="archive-thumb" src="images/issue-04.png" alt="Issue 04 cover">
+        <div class="archive-info">
+          <h3>Issue 04</h3>
+          <p>April 2027</p>
+          <div class="nr-actions">
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-book-open"></i> Read</a>
+            <a href="#" class="nr-btn nr-btn--outline nr-btn--sm"><i class="fa-solid fa-download"></i> Download</a>
+          </div>
+        </div>
+      </article>
+    </div>
   </section>
 
-  <!-- PRESS RELEASES -->
-  <section class="section">
-    <h2 class="section-title">Press Releases</h2>
-    <p>
-      Our press releases will cover major announcements, product launches, and strategic partnerships. Check back regularly for new content.
-    </p>
-  </section>
-
-  <!-- SOCIAL MEDIA -->
-  <section class="section">
-    <h2 class="section-title">Follow Us on Social Media</h2>
-    <p>
-      For real-time updates and behind-the-scenes content, follow us on:
-    </p>
-    <ul>
-      <li><a href="https://instagram.com/rajindustries" target="_blank">Instagram</a></li>
-      <li><a href="https://youtube.com/rajindustries" target="_blank">YouTube</a></li>
-      <li><a href="https://twitter.com/rajindustries" target="_blank">X/Twitter</a></li>
-    </ul>
-  </section>
-
-  <!-- MEDIA KIT -->
-  <section class="section">
-    <h2 class="section-title">Media Kit</h2>
-    <p>
-      Journalists and media professionals can access our logo, press photos, and company factsheets. Contact us for access.
-    </p>
-  </section>
 </main>
 <footer id="footer"></footer>
 </body>

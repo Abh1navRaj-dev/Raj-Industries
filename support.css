@@ -72,12 +72,26 @@ body{
 }
 .cf-card summary { cursor: pointer; font-weight: 700; color: var(--font-color-feature); }
 .cf-form input,
-.cf-form textarea {
+.cf-form textarea,
+.cf-form select {
     padding: 0.85rem 1rem;
     border: 1px solid var(--color-border);
     border-radius: 0.7rem;
     font: inherit;
     resize: vertical;
+}
+.cf-form select {
+    appearance: none;
+    cursor: pointer;
+    background: var(--background-color) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23012E7C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 1rem center;
+    padding-right: 2.5rem;
+}
+.cf-form select:invalid {
+    color: var(--font-color-muted);   /* grey while "Select enquiry type" is showing */
+}
+.cf-form select:focus-visible {
+    outline: 2px solid var(--primary-color-light);
+    outline-offset: 2px;
 }
 .cf-form button { cursor: pointer; }
 .cf-image {

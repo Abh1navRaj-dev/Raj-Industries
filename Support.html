@@ -79,6 +79,15 @@
         <input type="text" name="name" placeholder="Name" aria-label="Name" required>
         <input type="email" name="email" placeholder="Email" aria-label="Email" required>
         <input type="tel" name="phone" placeholder="Phone" aria-label="Phone">
+        <select name="enquiry-type" aria-label="Enquiry type" required>
+            <option value="" disabled selected>Select enquiry type</option>
+            <option value="general">General Enquiry</option>
+            <option value="partnership">Business Partnership</option>
+            <option value="brand">Brand-related Enquiry</option>
+            <option value="media">Media &amp; Press</option>
+            <option value="careers">Careers</option>
+            <option value="other">Others</option>
+        </select>
         <textarea name="message" rows="5" placeholder="Message" aria-label="Message" required></textarea>
         <button type="submit" class="hero-button hero-button-primary">Send Message &rarr;</button>
         </form>
